@@ -103,6 +103,10 @@ src/
 4. Надішліть форму без обов’язкових полів, а потім із тестовими даними; мережевого запиту бути не повинно.
 5. Увімкніть `prefers-reduced-motion: reduce`: декоративні анімації hero мають зупинитися.
 
+## Routing on static hosts
+
+The application uses `BrowserRouter`. A static host must therefore rewrite direct requests for client-side routes such as `/leistungen`, `/ueber-uns` or `/termin-kontakt` to `index.html`; otherwise refreshing or opening those URLs directly can return a host-level 404. After the application loads, unknown paths are redirected to `/` by the React router.
+
 ## Before production use
 
 For a real workshop deployment, replace demo content with verified company data, connect the contact flow to a production backend/form provider, review cookie/consent requirements, validate `Impressum` and `Datenschutz`, and configure local SEO/analytics for the actual business location.
