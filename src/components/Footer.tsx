@@ -1,3 +1,4 @@
+import { DeveloperCredit } from '../DeveloperCredit';
 import { Link } from 'react-router-dom';
 import styled from 'styled-components';
 
@@ -161,6 +162,7 @@ export const Footer = () => (
           ))}
         </span>
       </Bottom>
+      <DeveloperCredit />
     </Inner>
   </Wrapper>
 );
